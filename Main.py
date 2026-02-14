@@ -9,3 +9,5 @@ if X > 0 and Y > 0:
     print("Time taken (seconds):", time)
 else:
     print("Values must be positive and non-zero.")
+
+print("Hello Git")
